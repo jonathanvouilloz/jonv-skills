@@ -25,6 +25,15 @@
       "skills": [
         "./skills/sales-call-deck"
       ]
+    },
+    {
+      "name": "design-craft",
+      "description": "Designs a web page or app screen that feels crafted: clean type, the product as hero, staged motion, screenshots and a fresh-context review.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/design-craft"
+      ]
     }
   ]
 }

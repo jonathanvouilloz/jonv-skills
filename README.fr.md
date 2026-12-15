@@ -10,6 +10,7 @@ Les skills d'agent que j'utilise pour créer des applications web métier pour m
 |---|---|---|
 | [perf-audit](skills/perf-audit/README.fr.md) | Audit de performance en lecture seule d'une app web métier (base, ORM, backend, cache, web, mobile). Écrit un rapport priorisé avec quick wins et priorités P1/P2/P3. Ne modifie jamais le code. | Stable — v1.0.0 |
 | [sales-call-deck](skills/sales-call-deck/README.fr.md) | Transforme la transcription d'un appel découverte et une proposition en deck HTML autonome pour l'appel de vente, avec vue présentateur : citations du prospect, questions à poser, antisèche d'objections. | Stable — v1.0.0 |
+| [design-craft](skills/design-craft/README.fr.md) | Conçoit une page web ou un écran d'app, du brief à la page relue : une police neutre, le produit animé en haut de page, cinq règles d'animation, captures et relecture par un agent neuf. Fusionne les idées de quatre skills de design publics. Instructions en anglais. | Stable — v1.0.0 |
 
 ## Installation
 
